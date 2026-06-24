@@ -1,0 +1,28 @@
+# Browser profiles (large binary folders)
+profiles/
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+*.db
+*.db-journal
+*.db-wal
+
+# Environment
+.env
+venv/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp scripts
+_debug_*.py
+_fix_*.py
+_rebuild_*.py
+_store_*.py
+_inspect_*.py
+_verify_*.py
+_precheck_*.py
